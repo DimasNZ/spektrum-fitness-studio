@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spektrum Fitness Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="logo">Spektrum Fitness Purwakarta</div>
+        <nav>
+            <ul>
+                <li><a href="index1.html" class="active">Home</a></li>
+                <li><a href="benefit.html">Benefit</a></li>
+                <li><a href="sign.html">Sign Up</a></li>
+                <li><a href="admin_login.html">For admin</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="sign" class="sign-section">
+        <div class="sign-overlay"></div>
+        <div class="sign-content">
+            <h1>User Login</h1>
+            <!-- Form -->
+            <form id="registrationForm" class="form-table" action="signin.php" method="POST" target="_blank">
+                <table>
+                    <tr>
+                        <td><label for="username">Username</label></td>
+                        <td><input type="text" id="username" name="username" placeholder="Masukkan username" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="password">Kata sandi</label></td>
+                        <td><input type="password" id="password" name="password" placeholder="Masukan kata sandi" required></td>
+                    </tr>
+                </table>
+                <button type="submit" id="loginButton" class="btn">MASUK</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Pop-up -->
+    <div class="overlay2" id="overlay2"></div>
+    <div class="popup2" id="popup2">
+        <p>Login Berhasil!</p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Spektrum Fitness Studio Purwakarta. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // JavaScript untuk pop-up
+        const loginButton = document.getElementById('loginButton');
+        const popup = document.getElementById('popup2');
+        const overlay = document.getElementById('overlay2');
+
+        loginButton.addEventListener('click', () => {
+            popup.classList.add('active');
+            overlay.classList.add('active');
+            
+            // Tunggu 3 detik, lalu arahkan ke halaman Home
+            setTimeout(() => {
+                window.location.href = "index1.html"; // Ubah "index1.html" ke halaman Home Anda
+            }, 3000);
+        });
+    </script>
+</body>
+</html>

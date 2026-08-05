@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spektrum Fitness Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="logo">Spektrum Fitness Purwakarta</div>
+        <nav>
+            <ul>
+                <li><a href="index1.html" class="active">Home</a></li>
+                <li><a href="benefit.html">Benefit</a></li>
+                <li><a href="sign.html">Sign Up</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="sign" class="sign-section">
+        <div class="sign-overlay"></div>
+        <div class="sign-content">
+            <h1>JOIN MEMBERSHIP</h1>
+            <form id="registrationForm" class="form-table" action="process_registration.php" method="POST">
+                <table>
+                    <tr>
+                        <td><label for="name">Nama Lengkap</label></td>
+                        <td><input type="text" id="name" name="nama" placeholder="Masukkan nama lengkap" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="email">Email</label></td>
+                        <td><input type="email" id="email" name="email" placeholder="Masukkan email" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="sandi">Buat kata sandi</label></td>
+                        <td><input type="password" id="sandi" name="sandi" placeholder="Masukkan sandi" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="start_date">Tanggal Daftar</label></td>
+                        <td><input type="date" id="start_date" name="start_date" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="package">Pilih Paket</label></td>
+                        <td>
+                            <select id="package" name="packet" required>
+                                <option value="bronze">Bronze</option>
+                                <option value="silver">Silver</option>
+                                <option value="gold">Gold</option>
+                            </select>
+                        </td>
+                    </tr>
+                </table>
+                <button type="submit" class="btn">Daftar Sekarang</button>
+                <a href="signin.html">Sudah punya akun? Masuk sekarang</a>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Spektrum Fitness Studio Purwakarta. All rights reserved.</p>
+    </footer>
+</body>
+</html>

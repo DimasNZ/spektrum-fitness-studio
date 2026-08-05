@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran - Spektrum Fitness Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="logo">Spektrum Fitness Purwakarta</div>
+        <nav>
+            <ul>
+                <li><a href="index1.html">Home</a></li>
+                <li><a href="benefit.html">Benefit</a></li>
+                <li><a href="sign.html">Sign In</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Payment Section -->
+    <section id="payment" class="payment-section">
+        <div class="payment-content">
+            <h1>Pembayaran</h1>
+            <p>Silakan scan QR code berikut untuk melakukan pembayaran:</p>
+            <img src="aset/qris.jpg" alt="QR Code untuk pembayaran" class="qr-code">
+            <form action="confirm_payment.php" method="GET">
+                <!-- Use hidden input to pass user email -->
+                <input type="hidden" name="email" value="<?php echo $_GET['email']; ?>">
+                <button type="submit" class="btn-submit">Sudah Melakukan Pembayaran</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Spektrum Fitness Studio Purwakarta. All rights reserved.</p>
+    </footer>
+</body>
+</html>
